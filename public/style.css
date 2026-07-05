@@ -1,0 +1,15 @@
+body {
+    background-color: whitesmoke;
+}
+
+h1 {
+    color: maroon;
+}
+
+.post{
+  background-color:  rgb(232, 202, 158);
+}
+
+.user{
+  font-style: italic;
+}
